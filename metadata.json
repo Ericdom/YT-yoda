@@ -1,0 +1,5 @@
+{
+  "name": "AI Song Finder & YouTube Explorer",
+  "description": "An intelligent music search application designed to find YouTube and YouTube Music tracks with precise duration filters and a specialized mode for discovering AI-generated songs using Gemini Search Grounding.",
+  "requestFramePermissions": []
+}
